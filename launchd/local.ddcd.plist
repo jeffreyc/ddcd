@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>local.ddcd</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>ABSOLUTE_DDCD_BINARY_PATH</string>
+        <string>ABSOLUTE_DDCD_CONFIG_PATH</string>
+    </array>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>DDCD_READY_FILE</key>
+        <string>ABSOLUTE_DDCD_READY_PATH</string>
+    </dict>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+    <key>StandardErrorPath</key>
+    <string>ABSOLUTE_DDCD_LOG_PATH</string>
+</dict>
+</plist>

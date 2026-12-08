@@ -1,0 +1,17 @@
+# Copy the System UUID from m1ddc display list detailed.
+display_uuid = "10ACB8A0-0000-0000-1419-0104A2435078"
+display_probe_executable = "/opt/homebrew/bin/m1ddc"
+interface = "en0"
+bind_ip = "192.168.1.20"
+port = 8443
+token = "REPLACE_WITH_OUTPUT_OF_OPENSSL_RAND_HEX_32"
+
+tls_cert = "/absolute/path/to/tls/ddcd-cert.pem"
+tls_key = "/absolute/path/to/tls/ddcd-key.pem"
+
+
+[[routes]]
+path = "/switch-to-usb-c"
+executable = "/opt/homebrew/bin/m1ddc"
+# Example only. Confirm selector and input with HDMI selected before installing.
+args = ["display", "YOUR_DISPLAY_ID", "set", "input", "27"]

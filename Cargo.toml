@@ -1,0 +1,25 @@
+[package]
+name = "ddcd"
+version = "1.0.0"
+authors = ["Jeff Cousens"]
+edition = "2024"
+description = "Home-network HTTPS trigger for switching monitor inputs on macOS"
+include = ["src/**", "launchd/**", "scripts/**", "tests/**", "ddcd.toml.example", "README.md", "AGENTS.md", "LICENSE-MIT.md", "LICENSE-APACHE.md"]
+documentation = "https://github.com/jeffreyc/ddcd"
+readme = "README.md"
+repository = "https://github.com/jeffreyc/ddcd"
+license = "MIT OR Apache-2.0"
+keywords = ["ddc", "macos", "monitor", "input-switching"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+axum = "0.8"
+hyper = { version = "1", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio", "service"] }
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+subtle = "2"
+tokio = { version = "1", features = ["macros", "net", "process", "rt", "sync", "time"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+toml = "0.9"
+x509-parser = "0.18"
